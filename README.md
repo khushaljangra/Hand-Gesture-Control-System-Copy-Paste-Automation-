@@ -1,6 +1,6 @@
 # ✋ Hand Gesture Control System (Copy-Paste Automation)
 
-A Python-based AI project that allows users to control copy and paste actions using **hand gestures** — no keyboard or mouse required.
+A Python-based project that allows users to control copy and paste actions using **hand gestures** — no keyboard or mouse required.
 
 ---
 
